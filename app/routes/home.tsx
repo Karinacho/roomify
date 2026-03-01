@@ -77,7 +77,7 @@ export default function Home() {
                                <h3>Project Manhattan</h3>
                                <div className='meta'>
                                    <Clock size={12} />
-                                   <span>{new Date('01.01.2027').toLocaleDateString()}</span>
+                                   <span>January 1, 2027</span>
                                     <span>By Kari</span>
                                </div>
                            </div>
